@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FLM Hosting - Hospedagem de servidores de última geração">
+    <title>FLM Hosting - Soluções em Hospedagem de Última Geração</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        /* Seu CSS existente aqui */
+        .plan-custom-icon {
+            width: 40px;
+            height: 40px;
+            object-fit: contain;
+        }
+
+        .plan-icon img {
+            width: 100%;
+            height: 100%;
+        }
+        
+    </style>
+</head>
+<body>
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="navbar-logo">
+                <img src="logo.webp" alt="FLM Hosting">
+                <span class="navbar-logo-text">FLM Hosting</span>
+            </a>
+
+            <ul class="navbar-menu">
+                <li><a href="#" class="navbar-link" data-i18n="nav_home">Início</a></li>
+                <li><a href="#" class="navbar-link" data-i18n="nav_minecraft">Minecraft</a></li>
+                <li><a href="#" class="navbar-link">
+                    <span data-i18n="nav_game_servers">Discord</span>
+                    <i class="fas fa-chevron-down"></i>
+                </a></li>
+                <li><a href="#" class="navbar-link">
+                    <span data-i18n="nav_servers">Servidores</span>
+                    <i class="fas fa-chevron-down"></i>
+                </a></li>
+                <li><a href="#" class="navbar-link">
+                    <span data-i18n="nav_applications">Aplicações</span>
+                    <i class="fas fa-chevron-down"></i>
+                </a></li>
+                <li><a href="#" class="navbar-link">
+                    <span data-i18n="nav_support">Suporte</span>
+                    <i class="fas fa-chevron-down"></i>
+                </a></li>
+            </ul>
+
+            <div class="navbar-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <div class="language-selector">
+                    <button class="language-btn" id="languageBtn">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 15'%3E%3Cpath fill='%23009739' d='M0 0h22v15H0z'/%3E%3Cpath fill='%23ffde00' d='M11 1.875L1.875 7.5 11 13.125 20.125 7.5z'/%3E%3Cpath fill='%23002776' d='M11 4.688a2.813 2.813 0 1 0 0 5.624 2.813 2.813 0 0 0 0-5.624z'/%3E%3C/svg%3E" alt="Português" class="language-flag" id="currentFlag">
+                        <span id="currentLanguage">Português</span>
+                    </button>
+                    <div class="language-dropdown" id="languageDropdown">
+                        <a href="#" class="language-option active" data-lang="pt">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 15'%3E%3Cpath fill='%23009739' d='M0 0h22v15H0z'/%3E%3Cpath fill='%23ffde00' d='M11 1.875L1.875 7.5 11 13.125 20.125 7.5z'/%3E%3Cpath fill='%23002776' d='M11 4.688a2.813 2.813 0 1 0 0 5.624 2.813 2.813 0 0 0 0-5.624z'/%3E%3C/svg%3E" alt="Português" class="language-flag">
+                            <span>Português</span>
+                            <i class="fas fa-check"></i>
+                        </a>
+                        <a href="#" class="language-option" data-lang="en">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30'%3E%3Cpath fill='%23b22234' d='M0 0h60v30H0z'/%3E%3Cpath stroke='%23fff' stroke-width='2.3' d='M0 3.5h60m0 4.6H0m0 4.6h60m0 4.6H0m0 4.6h60m0 4.6H0'/%3E%3Cpath fill='%233c3b6e' d='M0 0h24v17H0z'/%3E%3C/svg%3E" alt="English" class="language-flag">
+                            <span>English</span>
+                            <i class="fas fa-check"></i>
+                        </a>
+                        <a href="#" class="language-option" data-lang="es">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 40'%3E%3Cpath fill='%23c60b1e' d='M0 0h60v40H0z'/%3E%3Cpath fill='%23ffc400' d='M0 10h60v20H0z'/%3E%3C/svg%3E" alt="Español" class="language-flag">
+                            <span>Español</span>
+                            <i class="fas fa-check"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <a href="#" class="client-area-btn" data-i18n="client_area">Área do Cliente</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-sparkles"></i>
+                    <span data-i18n="hero_badge">🎉 Cupom de Lançamento: INAUGURAÇÃO5</span>
+                </div>
+
+                <h1 class="hero-title" data-i18n="hero_title">Soluções em Hospedagem de última Geração</h1>
+
+                <p class="hero-description" data-i18n="hero_description">
+                    Experimente desempenho, segurança, estabilidade e suporte incomparáveis em nossa plataforma de hospedagem de ponta.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#plans" class="btn-primary">
+                        <span data-i18n="hero_btn_primary">Confira nossos planos</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#" class="btn-secondary">
+                        <span data-i18n="hero_btn_secondary">Saiba mais</span>
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-illustration">
+                <svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="250" cy="200" r="180" fill="url(#purpleGradient)" opacity="0.3"/>
+                    <ellipse cx="150" cy="100" rx="40" ry="25" fill="#e0e7ff"/>
+                    <ellipse cx="350" cy="120" rx="35" ry="22" fill="#e0e7ff"/>
+                    <rect x="200" y="150" width="100" height="150" rx="8" fill="#7c3aed"/>
+                    <rect x="210" y="160" width="20" height="30" rx="2" fill="#6d28d9"/>
+                    <rect x="240" y="160" width="20" height="30" rx="2" fill="#6d28d9"/>
+                    <rect x="270" y="160" width="20" height="30" rx="2" fill="#6d28d9"/>
+                    <rect x="210" y="200" width="20" height="30" rx="2" fill="#6d28d9"/>
+                    <rect x="240" y="200" width="20" height="30" rx="2" fill="#6d28d9"/>
+                    <rect x="270" y="200" width="20" height="30" rx="2" fill="#6d28d9"/>
+                    <rect x="210" y="240" width="20" height="30" rx="2" fill="#6d28d9"/>
+                    <rect x="240" y="240" width="20" height="30" rx="2" fill="#6d28d9"/>
+                    <rect x="270" y="240" width="20" height="30" rx="2" fill="#6d28d9"/>
+                    <line x1="250" y1="150" x2="250" y2="120" stroke="#8b5cf6" stroke-width="3"/>
+                    <circle cx="250" cy="120" r="5" fill="#a78bfa"/>
+                    <rect x="120" y="200" width="70" height="100" rx="6" fill="#8b5cf6"/>
+                    <rect x="130" y="210" width="15" height="20" rx="2" fill="#7c3aed"/>
+                    <rect x="155" y="210" width="15" height="20" rx="2" fill="#7c3aed"/>
+                    <rect x="130" y="240" width="15" height="20" rx="2" fill="#7c3aed"/>
+                    <rect x="155" y="240" width="15" height="20" rx="2" fill="#7c3aed"/>
+                    <rect x="130" y="270" width="15" height="20" rx="2" fill="#7c3aed"/>
+                    <rect x="155" y="270" width="15" height="20" rx="2" fill="#7c3aed"/>
+                    <rect x="310" y="180" width="80" height="120" rx="6" fill="#6d28d9"/>
+                    <rect x="320" y="190" width="18" height="25" rx="2" fill="#5b21b6"/>
+                    <rect x="348" y="190" width="18" height="25" rx="2" fill="#5b21b6"/>
+                    <rect x="320" y="225" width="18" height="25" rx="2" fill="#5b21b6"/>
+                    <rect x="348" y="225" width="18" height="25" rx="2" fill="#5b21b6"/>
+                    <rect x="320" y="260" width="18" height="25" rx="2" fill="#5b21b6"/>
+                    <rect x="348" y="260" width="18" height="25" rx="2" fill="#5b21b6"/>
+                    <rect x="80" y="300" width="340" height="10" rx="5" fill="#7c3aed" opacity="0.5"/>
+                    <defs>
+                        <linearGradient id="purpleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#7c3aed;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#a78bfa;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section class="services">
+        <div class="services-container">
+            <div class="section-header">
+                <span class="section-badge" data-i18n="services_badge">Nossos Serviços</span>
+                <h2 class="section-title" data-i18n="services_title">Hospedagem para Todos os Tipos de Projetos</h2>
+                <p class="section-description" data-i18n="services_description">
+                    Oferecemos soluções de hospedagem especializadas para diferentes tipos de aplicações e servidores.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fab fa-discord"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="service_bots_title">Bots Discord</h3>
+                    <p class="service-description" data-i18n="service_bots_description">
+                        Hospede seus bots Discord com alta disponibilidade e recursos dedicados para garantir performance 24/7.
+                    </p>
+                    <a href="https://discord.gg/flmhosting" class="service-link">
+                        <span data-i18n="service_explore">Explorar mais</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="service_websites_title">Websites</h3>
+                    <p class="service-description" data-i18n="service_websites_description">
+                        Hospedagem web otimizada para sites estáticos e dinâmicos com SSL gratuito e CDN integrado.
+                    </p>
+                    <a href="https://discord.gg/flmhosting" class="service-link">
+                        <span data-i18n="service_explore">Explorar mais</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="service_minecraft_title">Minecraft</h3>
+                    <p class="service-description" data-i18n="service_minecraft_description">
+                        Servidores Minecraft otimizados com proteção anti-DDoS, backups automáticos e painel de controle intuitivo.
+                    </p>
+                    <a href="https://discord.gg/flmhosting" class="service-link">
+                        <span data-i18n="service_explore">Explorar mais</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 class="service-title" data-i18n="service_fivem_title">FiveM</h3>
+                    <p class="service-description" data-i18n="service_fivem_description">
+                        Hospedagem especializada para servidores FiveM com suporte completo e recursos de alta performance.
+                    </p>
+                    <a href="https://discord.gg/flmhosting" class="service-link">
+                        <span data-i18n="service_explore">Explorar mais</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BENEFITS SECTION ==================== -->
+    <section class="benefits">
+        <div class="benefits-container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="benefits_title">Benefícios de um serviço de qualidade</h2>
+                <p class="section-description" data-i18n="benefits_description">
+                    Descubra como oferecemos estabilidade, segurança e suporte incomparável para o seu projeto.
+                </p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="benefit-title" data-i18n="benefit_1_title">Segurança</h3>
+                    <p class="benefit-description" data-i18n="benefit_1_description">
+                        Proteção com Cloudflare 100% Inline, firewall premium e DNS de alta performance para conexões seguras e rápidas.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="benefit-title" data-i18n="benefit_2_title">Uptime 99,7%</h3>
+                    <p class="benefit-description" data-i18n="benefit_2_description">
+                        Garantimos 99,7% de uptime, mantendo seus jogos e aplicações sempre online e sem interrupções.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="benefit-title" data-i18n="benefit_3_title">Suporte rápido</h3>
+                    <p class="benefit-description" data-i18n="benefit_3_description">
+                        Suporte ágil e eficiente, pronto para ajudar você a qualquer hora, com atendimento rápido e amigável.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== INFRASTRUCTURE SECTION ==================== -->
+    <section class="infrastructure">
+        <div class="infrastructure-container">
+            <div class="infrastructure-visual">
+                <svg viewBox="0 0 450 400" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="225" cy="200" r="150" fill="url(#infraGradient)" opacity="0.2"/>
+                    <path d="M 150 280 L 300 280 L 320 300 L 130 300 Z" fill="#7c3aed" opacity="0.3"/>
+                    <rect x="170" y="120" width="110" height="160" rx="8" fill="#6d28d9"/>
+                    <rect x="180" y="135" width="90" height="25" rx="3" fill="#8b5cf6"/>
+                    <rect x="180" y="170" width="90" height="25" rx="3" fill="#8b5cf6"/>
+                    <rect x="180" y="205" width="90" height="25" rx="3" fill="#8b5cf6"/>
+                    <rect x="180" y="240" width="90" height="25" rx="3" fill="#8b5cf6"/>
+                    <circle cx="190" cy="147" r="3" fill="#10b981"/>
+                    <circle cx="200" cy="147" r="3" fill="#10b981"/>
+                    <circle cx="210" cy="147" r="3" fill="#3b82f6"/>
+                    <circle cx="190" cy="182" r="3" fill="#10b981"/>
+                    <circle cx="200" cy="182" r="3" fill="#10b981"/>
+                    <circle cx="210" cy="182" r="3" fill="#3b82f6"/>
+                    <circle cx="190" cy="217" r="3" fill="#10b981"/>
+                    <circle cx="200" cy="217" r="3" fill="#10b981"/>
+                    <circle cx="210" cy="217" r="3" fill="#3b82f6"/>
+                    <circle cx="190" cy="252" r="3" fill="#10b981"/>
+                    <circle cx="200" cy="252" r="3" fill="#10b981"/>
+                    <circle cx="210" cy="252" r="3" fill="#3b82f6"/>
+                    <line x1="230" y1="140" x2="260" y2="140" stroke="#5b21b6" stroke-width="2"/>
+                    <line x1="230" y1="145" x2="260" y2="145" stroke="#5b21b6" stroke-width="2"/>
+                    <line x1="230" y1="150" x2="260" y2="150" stroke="#5b21b6" stroke-width="2"/>
+                    <line x1="230" y1="175" x2="260" y2="175" stroke="#5b21b6" stroke-width="2"/>
+                    <line x1="230" y1="180" x2="260" y2="180" stroke="#5b21b6" stroke-width="2"/>
+                    <line x1="230" y1="185" x2="260" y2="185" stroke="#5b21b6" stroke-width="2"/>
+                    <path d="M 225 100 Q 150 80 100 120" stroke="#a78bfa" stroke-width="3" fill="none" opacity="0.6"/>
+                    <path d="M 225 100 Q 300 80 350 120" stroke="#a78bfa" stroke-width="3" fill="none" opacity="0.6"/>
+                    <circle cx="100" cy="120" r="8" fill="#7c3aed"/>
+                    <circle cx="350" cy="120" r="8" fill="#7c3aed"/>
+                    <circle cx="225" cy="100" r="10" fill="#8b5cf6"/>
+                    <defs>
+                        <linearGradient id="infraGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#7c3aed;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#c4b5fd;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+
+            <div class="infrastructure-content">
+                <span class="infrastructure-badge" data-i18n="infra_badge">Infraestrutura premium</span>
+                <h2 class="infrastructure-title" data-i18n="infra_title">Servidores de Alta Performance</h2>
+                <p class="infrastructure-description" data-i18n="infra_description">
+                    Nossa infraestrutura é construída com hardware de última geração, garantindo velocidade e estabilidade para seus jogos e aplicações.
+                </p>
+
+                <div class="infrastructure-features">
+                    <div class="infrastructure-feature">
+                        <div class="infrastructure-feature-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="infrastructure-feature-content">
+                            <h3 data-i18n="infra_feature_1_title">Data center tier III</h3>
+                            <p data-i18n="infra_feature_1_description">
+                                Estamos localizados no Data Center Ascenty, em Osasco - SP
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="infrastructure-feature">
+                        <div class="infrastructure-feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="infrastructure-feature-content">
+                            <h3 data-i18n="infra_feature_2_title">Proteção anti-ddos Cloudflare</h3>
+                            <p data-i18n="infra_feature_2_description">
+                                Contamos com a proteção DDoS Cloudflare Magic Transit 100% Inline
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="infrastructure-feature">
+                        <div class="infrastructure-feature-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="infrastructure-feature-content">
+                            <h3 data-i18n="infra_feature_3_title">Uptime</h3>
+                            <p data-i18n="infra_feature_3_description">
+                                Serviços estáveis e com hardware de última geração
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="infrastructure-feature">
+                        <div class="infrastructure-feature-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <div class="infrastructure-feature-content">
+                            <h3 data-i18n="infra_feature_4_title">Flexibilidade</h3>
+                            <p data-i18n="infra_feature_4_description">
+                                Diversos processadores para todo tipo de aplicação
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PLANS SECTION ==================== -->
+    <section class="plans" id="plans">
+        <div class="plans-container">
+            <div class="plans-header">
+                <h2 class="plans-title" data-i18n="plans_title">Escolha o Plano Perfeito para Você</h2>
+                <p class="plans-subtitle" data-i18n="plans_subtitle">
+                    De projetos pessoais a grandes empresas, temos o plano ideal para suas aplicações.
+                </p>
+            </div>
+
+            <div class="plans-grid">
+                <!-- Bronze Plan -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <div class="plan-name">
+                            <div class="plan-icon">
+                                <img src="bronze.png" alt="Bronze" class="plan-custom-icon">
+                            </div>
+                            <h3 data-i18n="plan_bronze_title">Bronze</h3>
+                        </div>
+                        <div class="plan-toggle">
+                            <input type="checkbox" id="economy-toggle" class="toggle-checkbox">
+                            <label for="economy-toggle" class="toggle-label"></label>
+                            <span class="toggle-text" data-i18n="plan_economy">Economy</span>
+                        </div>
+                    </div>
+
+                    <p class="plan-description" data-i18n="plan_bronze_description">
+                        Perfeito para iniciantes que desejam testar aplicações e bots em pequena escala.
+                    </p>
+
+                    <div class="plan-pricing">
+                        <div class="plan-current-price">
+                            <span class="plan-price">R$0,00</span>
+                            <span class="plan-period"></span>
+                        </div>
+                        <div class="plan-annual-price"></div>
+                    </div>
+
+                    <div class="plan-specs">
+                        <div class="plan-spec">
+                            <div class="plan-spec-icon">
+                                <i class="fas fa-microchip"></i>
+                            </div>
+                            <div class="plan-spec-label" data-i18n="plan_spec_vcpus_label">vCPUs</div>
+                            <div class="plan-spec-value" data-i18n="plan_bronze_vcpus_value">0.25</div>
+                        </div>
+                        <div class="plan-spec">
+                            <div class="plan-spec-icon">
+                                <i class="fas fa-hdd"></i>
+                            </div>
+                            <div class="plan-spec-label" data-i18n="plan_spec_ssd_label">SSD</div>
+                            <div class="plan-spec-value" data-i18n="plan_bronze_ssd_value">1GB</div>
+                        </div>
+                        <div class="plan-spec">
+                            <div class="plan-spec-icon">
+                                <i class="fas fa-memory"></i>
+                            </div>
+                            <div class="plan-spec-label" data-i18n="plan_spec_ram_label">RAM</div>
+                            <div class="plan-spec-value" data-i18n="plan_bronze_ram_value">128MB</div>
+                        </div>
+                    </div>
+
+                    <div class="plan-features">
+                        <div class="plan-features-title" data-i18n="plan_resources">Recursos:</div>
+                        <div class="plan-features-list">
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_bronze_feature_1">Suporte via Discord</span>
+                            </div>
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_bronze_feature_2">Vertra Shield</span>
+                            </div>
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_bronze_feature_3">SLA de 99.9%</span>
+                            </div>
+                            <div class="plan-feature excluded">
+                                <i class="fas fa-times"></i>
+                                <span data-i18n="plan_bronze_feature_4">Backups diários</span>
+                            </div>
+                            <div class="plan-feature excluded">
+                                <i class="fas fa-times"></i>
+                                <span data-i18n="plan_bronze_feature_5">Criação de backups</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="plan-button secondary">
+                        <span data-i18n="plan_bronze_button">Upar um projeto agora</span> <i class="fas fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+                <!-- Iron Plan -->
+                <div class="plan-card featured">
+                    <span class="plan-badge" data-i18n="plan_iron_badge">Popular</span>
+                    
+                    <div class="plan-header">
+                        <div class="plan-name">
+                            <div class="plan-icon">
+                                <img src="iron.png" alt="Iron" class="plan-custom-icon">
+                            </div>
+                            <h3 data-i18n="plan_iron_title">Iron</h3>
+                        </div>
+                    </div>
+
+                    <p class="plan-description" data-i18n="plan_iron_description">
+                        Para projetos em crescimento com recursos avançados e monitoramento.
+                    </p>
+
+                    <div class="plan-pricing">
+                        <div class="plan-old-price">
+                            R$6,99
+                            <span class="plan-discount" data-i18n="plan_iron_discount">Economize R$ 22,78</span>
+                        </div>
+                        <div class="plan-current-price">
+                            <span class="plan-price">R$5.09</span>
+                            <span class="plan-period" data-i18n="plan_period">/mês</span>
+                        </div>
+                        <div class="plan-annual-price" data-i18n="plan_iron_annual_price">R$61.10 por ano</div>
+                    </div>
+
+                    <div class="plan-specs">
+                        <div class="plan-spec">
+                            <div class="plan-spec-icon">
+                                <i class="fas fa-microchip"></i>
+                            </div>
+                            <div class="plan-spec-label" data-i18n="plan_spec_vcpus_label">vCPUs</div>
+                            <div class="plan-spec-value" data-i18n="plan_iron_vcpus_value">0.5</div>
+                        </div>
+                        <div class="plan-spec">
+                            <div class="plan-spec-icon">
+                                <i class="fas fa-hdd"></i>
+                            </div>
+                            <div class="plan-spec-label" data-i18n="plan_spec_ssd_label">SSD</div>
+                            <div class="plan-spec-value" data-i18n="plan_iron_ssd_value">8GB</div>
+                        </div>
+                        <div class="plan-spec">
+                            <div class="plan-spec-icon">
+                                <i class="fas fa-memory"></i>
+                            </div>
+                            <div class="plan-spec-label" data-i18n="plan_spec_ram_label">RAM</div>
+                            <div class="plan-spec-value" data-i18n="plan_iron_ram_value">1GB</div>
+                        </div>
+                    </div>
+
+                    <div class="plan-features">
+                        <div class="plan-features-title" data-i18n="plan_resources">Recursos:</div>
+                        <div class="plan-features-list">
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_iron_feature_1">Suporte prioritário 24/7</span>
+                            </div>
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_iron_feature_2">Métricas avançadas</span>
+                            </div>
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_iron_feature_3">Vertra Shield</span>
+                            </div>
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_iron_feature_4">Gerenciador de Arquivos</span>
+                            </div>
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_iron_feature_5">SLA de 99.9%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="plan-button primary">
+                        <span data-i18n="plan_iron_button">Faça login primeiro</span> <i class="fas fa-gem"></i>
+                    </a>
+                </div>
+
+                <!-- Gold Plan -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <div class="plan-name">
+                            <div class="plan-icon">
+                                <img src="gold.png" alt="Gold" class="plan-custom-icon">
+                            </div>
+                            <h3 data-i18n="plan_gold_title">Gold</h3>
+                        </div>
+                    </div>
+
+                    <p class="plan-description" data-i18n="plan_gold_description">
+                        Projetado para negócios em crescimento com alta disponibilidade.
+                    </p>
+
+                    <div class="plan-pricing">
+                        <div class="plan-old-price">
+                            R$12,99
+                            <span class="plan-discount" data-i18n="plan_gold_discount">Economize R$ 43,78</span>
+                        </div>
+                        <div class="plan-current-price">
+                            <span class="plan-price">R$9.34</span>
+                            <span class="plan-period" data-i18n="plan_period">/mês</span>
+                        </div>
+                        <div class="plan-annual-price" data-i18n="plan_gold_annual_price">R$112.10 por ano</div>
+                    </div>
+
+                    <div class="plan-specs">
+                        <div class="plan-spec">
+                            <div class="plan-spec-icon">
+                                <i class="fas fa-microchip"></i>
+                            </div>
+                            <div class="plan-spec-label" data-i18n="plan_spec_vcpus_label">vCPUs</div>
+                            <div class="plan-spec-value" data-i18n="plan_gold_vcpus_value">1</div>
+                        </div>
+                        <div class="plan-spec">
+                            <div class="plan-spec-icon">
+                                <i class="fas fa-hdd"></i>
+                            </div>
+                            <div class="plan-spec-label" data-i18n="plan_spec_ssd_label">SSD</div>
+                            <div class="plan-spec-value" data-i18n="plan_gold_ssd_value">16GB</div>
+                        </div>
+                        <div class="plan-spec">
+                            <div class="plan-spec-icon">
+                                <i class="fas fa-memory"></i>
+                            </div>
+                            <div class="plan-spec-label" data-i18n="plan_spec_ram_label">RAM</div>
+                            <div class="plan-spec-value" data-i18n="plan_gold_ram_value">2GB</div>
+                        </div>
+                    </div>
+
+                    <div class="plan-features">
+                        <div class="plan-features-title" data-i18n="plan_resources">Recursos:</div>
+                        <div class="plan-features-list">
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_gold_feature_1">Suporte prioritário 24/7</span>
+                            </div>
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_gold_feature_2">Backups diários</span>
+                            </div>
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_gold_feature_3">Criação de backups</span>
+                            </div>
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_gold_feature_4">Reinício automático</span>
+                            </div>
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_gold_feature_5">Métricas avançadas</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="plan-button primary">
+                        <span data-i18n="plan_gold_button">Faça login primeiro</span> <i class="fas fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+                <!-- Diamond Plan -->
+                <div class="plan-card diamond-plan">
+                    <div class="plan-header">
+                        <div class="plan-name">
+                            <div class="plan-icon">
+                                <img src="diamond.png" alt="Diamond" class="plan-custom-icon">
+                            </div>
+                            <h3 data-i18n="plan_diamond_title">Diamante</h3>
+                        </div>
+                    </div>
+                    <p class="plan-description" data-i18n="plan_diamond_description">
+                        Solução robusta para grandes empresas com suporte premium e recursos ilimitados.
+                    </p>
+                    <div class="plan-pricing">
+                        <div class="plan-current-price">
+                            <span class="plan-price">R$20.39</span>
+                            <span class="plan-period" data-i18n="plan_period">/mês</span>
+                        </div>
+                        <div class="plan-annual-price" data-i18n="plan_diamond_annual_price">R$244.70 por ano</div>
+                    </div>
+                    <div class="plan-specs">
+                        <div class="plan-spec">
+                            <div class="plan-spec-icon">
+                                <i class="fas fa-microchip"></i>
+                            </div>
+                            <div class="plan-spec-label" data-i18n="plan_spec_vcpus_label">vCPUs</div>
+                            <div class="plan-spec-value" data-i18n="plan_diamond_vcpus_value">2</div>
+                        </div>
+                        <div class="plan-spec">
+                            <div class="plan-spec-icon">
+                                <i class="fas fa-hdd"></i>
+                            </div>
+                            <div class="plan-spec-label" data-i18n="plan_spec_ssd_label">SSD</div>
+                            <div class="plan-spec-value" data-i18n="plan_diamond_ssd_value">32GB</div>
+                        </div>
+                        <div class="plan-spec">
+                            <div class="plan-spec-icon">
+                                <i class="fas fa-memory"></i>
+                            </div>
+                            <div class="plan-spec-label" data-i18n="plan_spec_ram_label">RAM</div>
+                            <div class="plan-spec-value" data-i18n="plan_diamond_ram_value">4GB</div>
+                        </div>
+                    </div>
+                    <div class="plan-features">
+                        <div class="plan-features-title" data-i18n="plan_resources">Recursos:</div>
+                        <div class="plan-features-list">
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_diamond_feature_1">Suporte premium 24/7</span>
+                            </div>
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_diamond_feature_2">Histórico de commits</span>
+                            </div>
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_diamond_feature_3">Backups diários</span>
+                            </div>
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_diamond_feature_4">Reverter commit</span>
+                            </div>
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_diamond_feature_5">Criação de backups</span>
+                            </div>
+                            <div class="plan-feature included">
+                                <i class="fas fa-check"></i>
+                                <span data-i18n="plan_diamond_feature_6">Reinício automático</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="plan-button primary">
+                        <span data-i18n="plan_diamond_button">Faça login primeiro</span> <i class="fas fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-server"></i>
+                        <span>FLM Hosting</span>
+                    </div>
+                    <p class="footer-tagline" data-i18n="footer_tagline">
+                        Sustentando Ideias. Construindo o Futuro.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4 data-i18n="footer_product">Produto</h4>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link" data-i18n="footer_features">Funcionalidades</a>
+                        <a href="#" class="footer-link" data-i18n="footer_pricing">Preços</a>
+                        <a href="#" class="footer-link" data-i18n="footer_documentation">Documentação</a>
+                        <a href="#" class="footer-link" data-i18n="footer_status">Status</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4 data-i18n="footer_company">Empresa</h4>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link" data-i18n="footer_about">Sobre</a>
+                        <a href="#" class="footer-link" data-i18n="footer_contact">Contato</a>
+                        <a href="#" class="footer-link" data-i18n="footer_terms">Termos de Serviço</a>
+                        <a href="#" class="footer-link" data-i18n="footer_privacy">Política de Privacidade</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4 data-i18n="footer_support">Suporte</h4>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link" data-i18n="footer_help_center">Central de Ajuda</a>
+                        <a href="#" class="footer-link" data-i18n="footer_community">Comunidade</a>
+                        <a href="#" class="footer-link" data-i18n="footer_api_docs">API Docs</a>
+                        <a href="#" class="footer-link" data-i18n="footer_forum">Fórum</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4 data-i18n="footer_resources">Recursos</h4>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link" data-i18n="footer_getting_started">Guia de Início</a>
+                        <a href="#" class="footer-link" data-i18n="footer_tutorials">Tutoriais</a>
+                        <a href="#" class="footer-link" data-i18n="footer_forum_link">Fórum</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-made-in">
+                    <span data-i18n="footer_made_in">Feito com</span>
+                    <i class="fas fa-heart"></i>
+                    <span data-i18n="footer_in_brazil">no Brasil</span>
+                    <span>🇧🇷</span>
+                </div>
+
+                <div class="footer-status">
+                    <span class="status-indicator"></span>
+                    <span data-i18n="footer_system_status">Status do Sistema</span>
+                </div>
+
+                <div class="footer-copyright">
+                    <span data-i18n="footer_copyright">© 2025 FLM Hosting. Todos os direitos reservados.</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Translations
+        const translations = {
+            pt: {
+                // Navigation
+                "nav_home": "Início",
+                "nav_minecraft": "Minecraft",
+                "nav_game_servers": "Discord",
+                "nav_servers": "Servidores",
+                "nav_applications": "Aplicações",
+                "nav_support": "Suporte",
+                "client_area": "Área do Cliente",
+
+                // Hero Section
+                "hero_badge": "🎉 Cupom de Lançamento: INAUGURAÇÃO5",
+                "hero_title": "Soluções em Hospedagem de última Geração",
+                "hero_description": "Experimente desempenho, segurança, estabilidade e suporte incomparáveis em nossa plataforma de hospedagem de ponta.",
+                "hero_btn_primary": "Confira nossos planos",
+                "hero_btn_secondary": "Saiba mais",
+
+                // Services Section
+                "services_badge": "Nossos Serviços",
+                "services_title": "Hospedagem para Todos os Tipos de Projetos",
+                "services_description": "Oferecemos soluções de hospedagem especializadas para diferentes tipos de aplicações e servidores.",
+                "service_bots_title": "Bots Discord",
+                "service_bots_description": "Hospede seus bots Discord com alta disponibilidade e recursos dedicados para garantir performance 24/7.",
+                "service_websites_title": "Websites",
+                "service_websites_description": "Hospedagem web otimizada para sites estáticos e dinâmicos com SSL gratuito e CDN integrado.",
+                "service_minecraft_title": "Minecraft",
+                "service_minecraft_description": "Servidores Minecraft otimizados com proteção anti-DDoS, backups automáticos e painel de controle intuitivo.",
+                "service_fivem_title": "FiveM",
+                "service_fivem_description": "Hospedagem especializada para servidores FiveM com suporte completo e recursos de alta performance.",
+                "service_explore": "Explorar mais",
+
+                // Benefits Section
+                "benefits_title": "Benefícios de um serviço de qualidade",
+                "benefits_description": "Descubra como oferecemos estabilidade, segurança e suporte incomparável para o seu projeto.",
+                "benefit_1_title": "Segurança",
+                "benefit_1_description": "Proteção com Cloudflare 100% Inline, firewall premium e DNS de alta performance para conexões seguras e rápidas.",
+                "benefit_2_title": "Uptime 99,7%",
+                "benefit_2_description": "Garantimos 99,7% de uptime, mantendo seus jogos e aplicações sempre online e sem interrupções.",
+                "benefit_3_title": "Suporte rápido",
+                "benefit_3_description": "Suporte ágil e eficiente, pronto para ajudar você a qualquer hora, com atendimento rápido e amigável.",
+
+                // Infrastructure Section
+                "infra_badge": "Infraestrutura premium",
+                "infra_title": "Servidores de Alta Performance",
+                "infra_description": "Nossa infraestrutura é construída com hardware de última geração, garantindo velocidade e estabilidade para seus jogos e aplicações.",
+                "infra_feature_1_title": "Data center tier III",
+                "infra_feature_1_description": "Estamos localizados no Data Center Ascenty, em Osasco - SP",
+                "infra_feature_2_title": "Proteção anti-ddos Cloudflare",
+                "infra_feature_2_description": "Contamos com a proteção DDoS Cloudflare Magic Transit 100% Inline",
+                "infra_feature_3_title": "Uptime",
+                "infra_feature_3_description": "Serviços estáveis e com hardware de última geração",
+                "infra_feature_4_title": "Flexibilidade",
+                "infra_feature_4_description": "Diversos processadores para todo tipo de aplicação",
+
+                // Plans Section
+                "plans_title": "Escolha o Plano Perfeito para Você",
+                "plans_subtitle": "De projetos pessoais a grandes empresas, temos o plano ideal para suas aplicações.",
+                
+                // Plan Specs Labels
+                "plan_spec_vcpus_label": "vCPUs",
+                "plan_spec_ssd_label": "SSD",
+                "plan_spec_ram_label": "RAM",
+                "plan_resources": "Recursos:",
+                "plan_period": "/mês",
+                "plan_economy": "Economy",
+
+                // Bronze Plan
+                "plan_bronze_title": "Bronze",
+                "plan_bronze_description": "Perfeito para iniciantes que desejam testar aplicações e bots em pequena escala.",
+                "plan_bronze_vcpus_value": "0.25",
+                "plan_bronze_ssd_value": "1GB",
+                "plan_bronze_ram_value": "128MB",
+                "plan_bronze_feature_1": "Suporte via Discord",
+                "plan_bronze_feature_2": "Vertra Shield",
+                "plan_bronze_feature_3": "SLA de 99.9%",
+                "plan_bronze_feature_4": "Backups diários",
+                "plan_bronze_feature_5": "Criação de backups",
+                "plan_bronze_button": "Upar um projeto agora",
+
+                // Iron Plan
+                "plan_iron_title": "Iron",
+                "plan_iron_badge": "Popular",
+                "plan_iron_description": "Para projetos em crescimento com recursos avançados e monitoramento.",
+                "plan_iron_discount": "Economize R$ 22,78",
+                "plan_iron_annual_price": "R$61.10 por ano",
+                "plan_iron_vcpus_value": "0.5",
+                "plan_iron_ssd_value": "8GB",
+                "plan_iron_ram_value": "1GB",
+                "plan_iron_feature_1": "Suporte prioritário 24/7",
+                "plan_iron_feature_2": "Métricas avançadas",
+                "plan_iron_feature_3": "Vertra Shield",
+                "plan_iron_feature_4": "Gerenciador de Arquivos",
+                "plan_iron_feature_5": "SLA de 99.9%",
+                "plan_iron_button": "Faça login primeiro",
+
+                // Gold Plan
+                "plan_gold_title": "Gold",
+                "plan_gold_description": "Projetado para negócios em crescimento com alta disponibilidade.",
+                "plan_gold_discount": "Economize R$ 43,78",
+                "plan_gold_annual_price": "R$112.10 por ano",
+                "plan_gold_vcpus_value": "1",
+                "plan_gold_ssd_value": "16GB",
+                "plan_gold_ram_value": "2GB",
+                "plan_gold_feature_1": "Suporte prioritário 24/7",
+                "plan_gold_feature_2": "Backups diários",
+                "plan_gold_feature_3": "Criação de backups",
+                "plan_gold_feature_4": "Reinício automático",
+                "plan_gold_feature_5": "Métricas avançadas",
+                "plan_gold_button": "Faça login primeiro",
+
+                // Diamond Plan
+                "plan_diamond_title": "Diamante",
+                "plan_diamond_description": "Solução robusta para grandes empresas com suporte premium e recursos ilimitados.",
+                "plan_diamond_annual_price": "R$244.70 por ano",
+                "plan_diamond_vcpus_value": "2",
+                "plan_diamond_ssd_value": "32GB",
+                "plan_diamond_ram_value": "4GB",
+                "plan_diamond_feature_1": "Suporte premium 24/7",
+                "plan_diamond_feature_2": "Histórico de commits",
+                "plan_diamond_feature_3": "Backups diários",
+                "plan_diamond_feature_4": "Reverter commit",
+                "plan_diamond_feature_5": "Criação de backups",
+                "plan_diamond_feature_6": "Reinício automático",
+                "plan_diamond_button": "Faça login primeiro",
+
+                // Footer
+                "footer_tagline": "Sustentando Ideias. Construindo o Futuro.",
+                "footer_product": "Produto",
+                "footer_features": "Funcionalidades",
+                "footer_pricing": "Preços",
+                "footer_documentation": "Documentação",
+                "footer_status": "Status",
+                "footer_company": "Empresa",
+                "footer_about": "Sobre",
+                "footer_contact": "Contato",
+                "footer_terms": "Termos de Serviço",
+                "footer_privacy": "Política de Privacidade",
+                "footer_support": "Suporte",
+                "footer_help_center": "Central de Ajuda",
+                "footer_community": "Comunidade",
+                "footer_api_docs": "API Docs",
+                "footer_forum": "Fórum",
+                "footer_resources": "Recursos",
+                "footer_getting_started": "Guia de Início",
+                "footer_tutorials": "Tutoriais",
+                "footer_forum_link": "Fórum",
+                "footer_made_in": "Feito com",
+                "footer_in_brazil": "no Brasil",
+                "footer_system_status": "Status do Sistema",
+                "footer_copyright": "© 2025 FLM Hosting. Todos os direitos reservados."
+            },
+            en: {
+                // Navigation
+                "nav_home": "Home",
+                "nav_minecraft": "Minecraft",
+                "nav_game_servers": "Discord",
+                "nav_servers": "Servers",
+                "nav_applications": "Applications",
+                "nav_support": "Support",
+                "client_area": "Client Area",
+
+                // Hero Section
+                "hero_badge": "🎉 Launch Coupon: INAUGURAÇÃO5",
+                "hero_title": "Next Generation Hosting Solutions",
+                "hero_description": "Experience unparalleled performance, security, stability and support on our cutting-edge hosting platform.",
+                "hero_btn_primary": "Check our plans",
+                "hero_btn_secondary": "Learn more",
+
+                // Services Section
+                "services_badge": "Our Services",
+                "services_title": "Hosting for All Types of Projects",
+                "services_description": "We offer specialized hosting solutions for different types of applications and servers.",
+                "service_bots_title": "Discord Bots",
+                "service_bots_description": "Host your Discord bots with high availability and dedicated resources to ensure 24/7 performance.",
+                "service_websites_title": "Websites",
+                "service_websites_description": "Optimized web hosting for static and dynamic sites with free SSL and integrated CDN.",
+                "service_minecraft_title": "Minecraft",
+                "service_minecraft_description": "Optimized Minecraft servers with anti-DDoS protection, automatic backups and intuitive control panel.",
+                "service_fivem_title": "FiveM",
+                "service_fivem_description": "Specialized hosting for FiveM servers with full support and high-performance resources.",
+                "service_explore": "Explore more",
+
+                // Benefits Section
+                "benefits_title": "Benefits of a quality service",
+                "benefits_description": "Discover how we offer stability, security and unparalleled support for your project.",
+                "benefit_1_title": "Security",
+                "benefit_1_description": "Protection with Cloudflare 100% Inline, premium firewall and high-performance DNS for secure and fast connections.",
+                "benefit_2_title": "Uptime 99.7%",
+                "benefit_2_description": "We guarantee 99.7% uptime, keeping your games and applications always online without interruptions.",
+                "benefit_3_title": "Fast support",
+                "benefit_3_description": "Agile and efficient support, ready to help you anytime with quick and friendly service.",
+
+                // Infrastructure Section
+                "infra_badge": "Premium infrastructure",
+                "infra_title": "High Performance Servers",
+                "infra_description": "Our infrastructure is built with state-of-the-art hardware, ensuring speed and stability for your games and applications.",
+                "infra_feature_1_title": "Tier III data center",
+                "infra_feature_1_description": "We are located in the Ascenty Data Center, in Osasco - SP",
+                "infra_feature_2_title": "Cloudflare anti-ddos protection",
+                "infra_feature_2_description": "We have Cloudflare Magic Transit DDoS protection 100% Inline",
+                "infra_feature_3_title": "Uptime",
+                "infra_feature_3_description": "Stable services with state-of-the-art hardware",
+                "infra_feature_4_title": "Flexibility",
+                "infra_feature_4_description": "Various processors for every type of application",
+
+                // Plans Section
+                "plans_title": "Choose the Perfect Plan for You",
+                "plans_subtitle": "From personal projects to large companies, we have the ideal plan for your applications.",
+                
+                // Plan Specs Labels
+                "plan_spec_vcpus_label": "vCPUs",
+                "plan_spec_ssd_label": "SSD",
+                "plan_spec_ram_label": "RAM",
+                "plan_resources": "Resources:",
+                "plan_period": "/month",
+                "plan_economy": "Economy",
+
+                // Bronze Plan
+                "plan_bronze_title": "Bronze",
+                "plan_bronze_description": "Perfect for beginners who want to test applications and bots on a small scale.",
+                "plan_bronze_vcpus_value": "0.25",
+                "plan_bronze_ssd_value": "1GB",
+                "plan_bronze_ram_value": "128MB",
+                "plan_bronze_feature_1": "Discord Support",
+                "plan_bronze_feature_2": "Vertra Shield",
+                "plan_bronze_feature_3": "99.9% SLA",
+                "plan_bronze_feature_4": "Daily backups",
+                "plan_bronze_feature_5": "Backup creation",
+                "plan_bronze_button": "Upload a project now",
+
+                // Iron Plan
+                "plan_iron_title": "Iron",
+                "plan_iron_badge": "Popular",
+                "plan_iron_description": "For growing projects with advanced resources and monitoring.",
+                "plan_iron_discount": "Save $4.50",
+                "plan_iron_annual_price": "$61.10 per year",
+                "plan_iron_vcpus_value": "0.5",
+                "plan_iron_ssd_value": "8GB",
+                "plan_iron_ram_value": "1GB",
+                "plan_iron_feature_1": "24/7 priority support",
+                "plan_iron_feature_2": "Advanced metrics",
+                "plan_iron_feature_3": "Vertra Shield",
+                "plan_iron_feature_4": "File Manager",
+                "plan_iron_feature_5": "99.9% SLA",
+                "plan_iron_button": "Login first",
+
+                // Gold Plan
+                "plan_gold_title": "Gold",
+                "plan_gold_description": "Designed for growing businesses with high availability.",
+                "plan_gold_discount": "Save $8.65",
+                "plan_gold_annual_price": "$112.10 per year",
+                "plan_gold_vcpus_value": "1",
+                "plan_gold_ssd_value": "16GB",
+                "plan_gold_ram_value": "2GB",
+                "plan_gold_feature_1": "24/7 priority support",
+                "plan_gold_feature_2": "Daily backups",
+                "plan_gold_feature_3": "Backup creation",
+                "plan_gold_feature_4": "Automatic restart",
+                "plan_gold_feature_5": "Advanced metrics",
+                "plan_gold_button": "Login first",
+
+                // Diamond Plan
+                "plan_diamond_title": "Diamond",
+                "plan_diamond_description": "Robust solution for large companies with premium support and unlimited resources.",
+                "plan_diamond_annual_price": "$244.70 per year",
+                "plan_diamond_vcpus_value": "2",
+                "plan_diamond_ssd_value": "32GB",
+                "plan_diamond_ram_value": "4GB",
+                "plan_diamond_feature_1": "24/7 premium support",
+                "plan_diamond_feature_2": "Commit history",
+                "plan_diamond_feature_3": "Daily backups",
+                "plan_diamond_feature_4": "Revert commit",
+                "plan_diamond_feature_5": "Backup creation",
+                "plan_diamond_feature_6": "Automatic restart",
+                "plan_diamond_button": "Login first",
+
+                // Footer
+                "footer_tagline": "Sustaining Ideas. Building the Future.",
+                "footer_product": "Product",
+                "footer_features": "Features",
+                "footer_pricing": "Pricing",
+                "footer_documentation": "Documentation",
+                "footer_status": "Status",
+                "footer_company": "Company",
+                "footer_about": "About",
+                "footer_contact": "Contact",
+                "footer_terms": "Terms of Service",
+                "footer_privacy": "Privacy Policy",
+                "footer_support": "Support",
+                "footer_help_center": "Help Center",
+                "footer_community": "Community",
+                "footer_api_docs": "API Docs",
+                "footer_forum": "Forum",
+                "footer_resources": "Resources",
+                "footer_getting_started": "Getting Started",
+                "footer_tutorials": "Tutorials",
+                "footer_forum_link": "Forum",
+                "footer_made_in": "Made with",
+                "footer_in_brazil": "in Brazil",
+                "footer_system_status": "System Status",
+                "footer_copyright": "© 2025 FLM Hosting. All rights reserved."
+            },
+            es: {
+                // Navigation
+                "nav_home": "Inicio",
+                "nav_minecraft": "Minecraft",
+                "nav_game_servers": "Discord",
+                "nav_servers": "Servidores",
+                "nav_applications": "Aplicaciones",
+                "nav_support": "Soporte",
+                "client_area": "Área del Cliente",
+
+                // Hero Section
+                "hero_badge": "🎉 Cupón de lanzamiento: INAUGURAÇÃO5",
+                "hero_title": "Soluciones de Alojamiento de Última Generación",
+                "hero_description": "Experimente rendimiento, seguridad, estabilidad y soporte incomparables en nuestra plataforma de alojamiento de vanguardia.",
+                "hero_btn_primary": "Consulta nuestros planes",
+                "hero_btn_secondary": "Saber más",
+
+                // Services Section
+                "services_badge": "Nuestros Servicios",
+                "services_title": "Alojamiento para Todos los Tipos de Proyectos",
+                "services_description": "Ofrecemos soluciones de alojamiento especializadas para diferentes tipos de aplicaciones y servidores.",
+                "service_bots_title": "Bots Discord",
+                "service_bots_description": "Aloje sus bots Discord con alta disponibilidad y recursos dedicados para garantizar rendimiento 24/7.",
+                "service_websites_title": "Sitios Web",
+                "service_websites_description": "Alojamiento web optimizado para sitios estáticos y dinámicos con SSL gratuito y CDN integrado.",
+                "service_minecraft_title": "Minecraft",
+                "service_minecraft_description": "Servidores Minecraft optimizados con protección anti-DDoS, copias de seguridad automáticas y panel de control intuitivo.",
+                "service_fivem_title": "FiveM",
+                "service_fivem_description": "Alojamiento especializado para servidores FiveM con soporte completo y recursos de alto rendimiento.",
+                "service_explore": "Explorar más",
+
+                // Benefits Section
+                "benefits_title": "Beneficios de un servicio de calidad",
+                "benefits_description": "Descubra cómo ofrecemos estabilidad, seguridad y soporte incomparable para su proyecto.",
+                "benefit_1_title": "Seguridad",
+                "benefit_1_description": "Protección con Cloudflare 100% Inline, firewall premium y DNS de alto rendimiento para conexiones seguras y rápidas.",
+                "benefit_2_title": "Tiempo de actividad 99,7%",
+                "benefit_2_description": "Garantizamos 99,7% de tiempo de actividad, manteniendo sus juegos y aplicaciones siempre en línea sin interrupciones.",
+                "benefit_3_title": "Soporte rápido",
+                "benefit_3_description": "Soporte ágil y eficiente, listo para ayudarle en cualquier momento con servicio rápido y amigable.",
+
+                // Infrastructure Section
+                "infra_badge": "Infraestructura premium",
+                "infra_title": "Servidores de Alto Rendimiento",
+                "infra_description": "Nuestra infraestructura está construida con hardware de última generación, garantizando velocidad y estabilidad para sus juegos y aplicaciones.",
+                "infra_feature_1_title": "Centro de datos nivel III",
+                "infra_feature_1_description": "Estamos ubicados en el Data Center Ascenty, en Osasco - SP",
+                "infra_feature_2_title": "Protección anti-ddos Cloudflare",
+                "infra_feature_2_description": "Contamos con protección DDoS Cloudflare Magic Transit 100% Inline",
+                "infra_feature_3_title": "Tiempo de actividad",
+                "infra_feature_3_description": "Servicios estables con hardware de última generación",
+                "infra_feature_4_title": "Flexibilidad",
+                "infra_feature_4_description": "Varios procesadores para cada tipo de aplicación",
+
+                // Plans Section
+                "plans_title": "Elija el Plan Perfecto para Usted",
+                "plans_subtitle": "Desde proyectos personales hasta grandes empresas, tenemos el plan ideal para sus aplicaciones.",
+                
+                // Plan Specs Labels
+                "plan_spec_vcpus_label": "vCPUs",
+                "plan_spec_ssd_label": "SSD",
+                "plan_spec_ram_label": "RAM",
+                "plan_resources": "Recursos:",
+                "plan_period": "/mes",
+                "plan_economy": "Economy",
+
+                // Bronze Plan
+                "plan_bronze_title": "Bronce",
+                "plan_bronze_description": "Perfecto para principiantes que desean probar aplicaciones y bots a pequeña escala.",
+                "plan_bronze_vcpus_value": "0.25",
+                "plan_bronze_ssd_value": "1GB",
+                "plan_bronze_ram_value": "128MB",
+                "plan_bronze_feature_1": "Soporte por Discord",
+                "plan_bronze_feature_2": "Vertra Shield",
+                "plan_bronze_feature_3": "SLA de 99.9%",
+                "plan_bronze_feature_4": "Copias de seguridad diarias",
+                "plan_bronze_feature_5": "Creación de copias de seguridad",
+                "plan_bronze_button": "Subir un proyecto ahora",
+
+                // Iron Plan
+                "plan_iron_title": "Hierro",
+                "plan_iron_badge": "Popular",
+                "plan_iron_description": "Para proyectos en crecimiento con recursos avanzados y monitoreo.",
+                "plan_iron_discount": "Ahorre $4.50",
+                "plan_iron_annual_price": "$61.10 por año",
+                "plan_iron_vcpus_value": "0.5",
+                "plan_iron_ssd_value": "8GB",
+                "plan_iron_ram_value": "1GB",
+                "plan_iron_feature_1": "Soporte prioritario 24/7",
+                "plan_iron_feature_2": "Métricas avanzadas",
+                "plan_iron_feature_3": "Vertra Shield",
+                "plan_iron_feature_4": "Administrador de archivos",
+                "plan_iron_feature_5": "SLA del 99.9%",
+                "plan_iron_button": "Inicie sesión primero",
+
+                // Gold Plan
+                "plan_gold_title": "Oro",
+                "plan_gold_description": "Diseñado para negocios en crecimiento con alta disponibilidad.",
+                "plan_gold_discount": "Ahorre $8.65",
+                "plan_gold_annual_price": "$112.10 por año",
+                "plan_gold_vcpus_value": "1",
+                "plan_gold_ssd_value": "16GB",
+                "plan_gold_ram_value": "2GB",
+                "plan_gold_feature_1": "Soporte prioritario 24/7",
+                "plan_gold_feature_2": "Copias de seguridad diarias",
+                "plan_gold_feature_3": "Creación de copias de seguridad",
+                "plan_gold_feature_4": "Reinicio automático",
+                "plan_gold_feature_5": "Métricas avanzadas",
+                "plan_gold_button": "Inicie sesión primero",
+
+                // Diamond Plan
+                "plan_diamond_title": "Diamante",
+                "plan_diamond_description": "Solución robusta para grandes empresas con soporte premium y recursos ilimitados.",
+                "plan_diamond_annual_price": "$244.70 por año",
+                "plan_diamond_vcpus_value": "2",
+                "plan_diamond_ssd_value": "32GB",
+                "plan_diamond_ram_value": "4GB",
+                "plan_diamond_feature_1": "Soporte premium 24/7",
+                "plan_diamond_feature_2": "Historial de commits",
+                "plan_diamond_feature_3": "Copias de seguridad diarias",
+                "plan_diamond_feature_4": "Revertir commit",
+                "plan_diamond_feature_5": "Creación de copias de seguridad",
+                "plan_diamond_feature_6": "Reinicio automático",
+                "plan_diamond_button": "Inicie sesión primero",
+
+                // Footer
+                "footer_tagline": "Sosteniendo Ideas. Construyendo el Futuro.",
+                "footer_product": "Producto",
+                "footer_features": "Funcionalidades",
+                "footer_pricing": "Precios",
+                "footer_documentation": "Documentación",
+                "footer_status": "Estado",
+                "footer_company": "Empresa",
+                "footer_about": "Acerca de",
+                "footer_contact": "Contacto",
+                "footer_terms": "Términos de Servicio",
+                "footer_privacy": "Política de Privacidad",
+                "footer_support": "Soporte",
+                "footer_help_center": "Centro de Ayuda",
+                "footer_community": "Comunidad",
+                "footer_api_docs": "API Docs",
+                "footer_forum": "Foro",
+                "footer_resources": "Recursos",
+                "footer_getting_started": "Guía de Inicio",
+                "footer_tutorials": "Tutoriales",
+                "footer_forum_link": "Foro",
+                "footer_made_in": "Hecho con",
+                "footer_in_brazil": "en Brasil",
+                "footer_system_status": "Estado del Sistema",
+                "footer_copyright": "© 2025 FLM Hosting. Todos los derechos reservados."
+            }
+        };
+
+        // Theme Toggle
+        const themeToggle = document.getElementById('themeToggle');
+        const html = document.documentElement;
+        const savedTheme = localStorage.getItem('theme') || 'dark';
+        html.setAttribute('data-theme', savedTheme);
+        updateThemeIcon(savedTheme);
+
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = html.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            html.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateThemeIcon(newTheme);
+        });
+
+        function updateThemeIcon(theme) {
+            const icon = themeToggle.querySelector('i');
+            icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+        }
+
+        // Language Selector
+        const languageBtn = document.getElementById('languageBtn');
+        const languageDropdown = document.getElementById('languageDropdown');
+        const languageOptions = document.querySelectorAll('.language-option');
+        const currentLanguage = document.getElementById('currentLanguage');
+        const currentFlag = document.getElementById('currentFlag');
+
+        const languageNames = {
+            pt: 'Português',
+            en: 'English',
+            es: 'Español'
+        };
+
+        const savedLang = localStorage.getItem('language') || 'pt';
+        setLanguage(savedLang);
+
+        languageBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            languageDropdown.classList.toggle('active');
+        });
+
+        document.addEventListener('click', () => {
+            languageDropdown.classList.remove('active');
+        });
+
+        languageOptions.forEach(option => {
+            option.addEventListener('click', (e) => {
+                e.preventDefault();
+                const lang = option.getAttribute('data-lang');
+                setLanguage(lang);
+                languageDropdown.classList.remove('active');
+            });
+        });
+
+        function setLanguage(lang) {
+            localStorage.setItem('language', lang);
+            const option = document.querySelector(`.language-option[data-lang="${lang}"]`);
+            const flagSrc = option.querySelector('.language-flag').src;
+            const langName = languageNames[lang];
+            
+            currentFlag.src = flagSrc;
+            currentLanguage.textContent = langName;
+            
+            languageOptions.forEach(opt => {
+                opt.classList.remove('active');
+                const checkIcon = opt.querySelector('.fa-check');
+                if (checkIcon) checkIcon.style.display = 'none';
+            });
+            option.classList.add('active');
+            const activeCheckIcon = option.querySelector('.fa-check');
+            if (activeCheckIcon) activeCheckIcon.style.display = 'block';
+            
+            translatePage(lang);
+        }
+
+        function translatePage(lang) {
+            const elements = document.querySelectorAll('[data-i18n]');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    element.textContent = translations[lang][key];
+                }
+            });
+        }
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && href.length > 1) {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
